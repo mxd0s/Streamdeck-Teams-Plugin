@@ -1,0 +1,35 @@
+{
+	"name": "streamdeck-teams-live",
+	"version": "0.3.0",
+	"private": true,
+	"description": "Unofficial macOS Stream Deck plugin for Microsoft Teams with live mute, camera, hand, and call status.",
+	"license": "MIT",
+	"type": "module",
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"build:ax": "mkdir -p com.teamslive.plugin.sdPlugin/bin && swiftc -O src/teams/teams-ax.swift -o com.teamslive.plugin.sdPlugin/bin/teams-ax",
+		"build": "npm run build:ax && rollup -c",
+		"icons": "node scripts/gen-icons.mjs",
+		"watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.teamslive.plugin\"",
+		"link": "streamdeck link com.teamslive.plugin.sdPlugin",
+		"validate": "streamdeck validate com.teamslive.plugin.sdPlugin",
+		"pack": "npm run build && streamdeck pack com.teamslive.plugin.sdPlugin -f -o ."
+	},
+	"dependencies": {
+		"@elgato/streamdeck": "^2.0.1"
+	},
+	"devDependencies": {
+		"@elgato/cli": "^1.7.0",
+		"@rollup/plugin-commonjs": "^28.0.2",
+		"@rollup/plugin-node-resolve": "^16.0.0",
+		"@rollup/plugin-terser": "^0.4.4",
+		"@rollup/plugin-typescript": "^12.1.2",
+		"@tsconfig/node20": "^20.1.4",
+		"@types/node": "^22.13.0",
+		"rollup": "^4.32.1",
+		"tslib": "^2.8.1",
+		"typescript": "^5.7.3"
+	}
+}

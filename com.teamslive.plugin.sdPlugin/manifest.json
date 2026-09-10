@@ -1,0 +1,90 @@
+{
+	"Name": "Teams Live",
+	"Version": "0.3.0.0",
+	"Author": "Teams Live",
+	"Actions": [
+		{
+			"Name": "Mute",
+			"UUID": "com.teamslive.plugin.mute",
+			"Icon": "imgs/actions/mute/icon",
+			"Tooltip": "Mikrofon umschalten, Live-Status auf der Taste",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/mute/key-idle",
+					"Title": "",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Kamera",
+			"UUID": "com.teamslive.plugin.camera",
+			"Icon": "imgs/actions/camera/icon",
+			"Tooltip": "Kamera umschalten, Live-Status auf der Taste",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/camera/key-idle",
+					"Title": "",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Hand heben",
+			"UUID": "com.teamslive.plugin.raise-hand",
+			"Icon": "imgs/actions/raise-hand/icon",
+			"Tooltip": "Hand heben oder senken",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/raise-hand/key-idle",
+					"Title": "",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Anruf",
+			"UUID": "com.teamslive.plugin.call",
+			"Icon": "imgs/actions/call/icon",
+			"Tooltip": "Annehmen wenn kein Call, Auflegen wenn im Call",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/call/key-idle",
+					"Title": "",
+					"ShowTitle": false
+				}
+			]
+		}
+	],
+	"Category": "Teams Live",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Microsoft Teams auf dem Stream Deck: Mute, Kamera, Hand, Annehmen/Auflegen — mit Live-Status.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 2,
+	"Software": {
+		"MinimumVersion": "6.9"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12.0"
+		}
+	],
+	"Nodejs": {
+		"Version": "20"
+	},
+	"UUID": "com.teamslive.plugin"
+}
